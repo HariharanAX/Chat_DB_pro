@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#7C4DFF"
+backgroundColor = "#0f1116"
+secondaryBackgroundColor = "#151a23"
+textColor = "#E6E6E6"
+font = "Inter"
+
+[server]
+headless = true
+runOnSave = true
+
+
